@@ -5,12 +5,12 @@
    A button with an empty link shows but does nothing.
 ========================================================= */
 const CONFIG = {
-    email:    "hello@example.com",
+    email:    "muazzamagha880@gmail.com",
     phone:    "",   // "+91 98765 43210"
     resume:   "resume.pdf",
 
-    github:   "",   // "https://github.com/your-username"
-    linkedin: "",   // "https://www.linkedin.com/in/your-username"
+    github:   "https://github.com/muazzam110",   // "https://github.com/your-username"
+    linkedin: "https://www.linkedin.com/in/muazzam-agha-32a337327?utm_source=share_via&utm_content=profile&utm_medium=member_android",   // "https://www.linkedin.com/in/your-username"
     x:        "",   // "https://x.com/your-username"
 
     // GitHub repository of each project
